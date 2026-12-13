@@ -1,186 +1,97 @@
 ---
-version: alpha
-name: Brief Deals - Stitch Design System
-description: High-signal, clean, modern design system for Brief Deals aggregator inspired by Google Stitch.
-
-colors:
-  primary: "#2563eb"
-  primary-hover: "#1d4ed8"
-  primary-light: "#eff6ff"
-  background: "#f8fafc"
-  surface: "#ffffff"
-  surface-subtle: "#f1f5f9"
-  surface-hover: "#f8fafc"
-  border: "#e2e8f0"
-  border-strong: "#cbd5e1"
-  text-primary: "#0f172a"
-  text-body: "#334155"
-  text-muted: "#64748b"
-  steam-bg: "#ecfdf5"
-  steam-text: "#065f46"
-  steam-border: "#a7f3d0"
-  toy-bg: "#fdf2f8"
-  toy-text: "#9d174d"
-  toy-border: "#fbcfe8"
-  flight-bg: "#faf5ff"
-  flight-text: "#6b21a8"
-  flight-border: "#e9d5ff"
-  hotel-bg: "#fffbeb"
-  hotel-text: "#92400e"
-  hotel-border: "#fde68a"
-  tech-bg: "#eff6ff"
-  tech-text: "#1e40af"
-  tech-border: "#bfdbfe"
-
-typography:
-  h1:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', sans-serif"
-    fontSize: "32px"
-    fontWeight: 800
-    lineHeight: 1.25
-    letterSpacing: "-0.02em"
-  h2:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', sans-serif"
-    fontSize: "18px"
-    fontWeight: 700
-    lineHeight: 1.45
-    letterSpacing: "-0.01em"
-  body:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', sans-serif"
-    fontSize: "14px"
-    fontWeight: 400
-    lineHeight: 1.65
-  caption:
-    fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', sans-serif"
-    fontSize: "12px"
-    fontWeight: 500
-    lineHeight: 1.5
-
-rounded:
-  sm: "4px"
-  md: "8px"
-  lg: "12px"
-  xl: "16px"
-  full: "9999px"
-
-spacing:
-  xs: "4px"
-  sm: "8px"
-  md: "16px"
-  lg: "24px"
-  xl: "32px"
-  xxl: "48px"
-
-components:
-  card:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text-body}"
-    typography: "{typography.body}"
-    rounded: "{rounded.lg}"
-    padding: "{spacing.lg}"
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "#ffffff"
-    rounded: "{rounded.md}"
-    padding: "8px 16px"
-  badge-hero:
-    backgroundColor: "{colors.primary-light}"
-    textColor: "{colors.primary}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "4px 12px"
-  search-bar:
-    backgroundColor: "{colors.background}"
-    textColor: "{colors.text-primary}"
-    typography: "{typography.body}"
-    rounded: "{rounded.md}"
-    padding: "10px 14px"
-  filter-pill:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text-body}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "6px 14px"
-  tag-steam:
-    backgroundColor: "{colors.steam-bg}"
-    textColor: "{colors.steam-text}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "3px 10px"
-  tag-toy:
-    backgroundColor: "{colors.toy-bg}"
-    textColor: "{colors.toy-text}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "3px 10px"
-  tag-flight:
-    backgroundColor: "{colors.flight-bg}"
-    textColor: "{colors.flight-text}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "3px 10px"
-  tag-hotel:
-    backgroundColor: "{colors.hotel-bg}"
-    textColor: "{colors.hotel-text}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "3px 10px"
-  tag-tech:
-    backgroundColor: "{colors.tech-bg}"
-    textColor: "{colors.tech-text}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "3px 10px"
+version: 5.1
+name: Universal Web Readability & Usability Design Guide
+description: Standalone, style-agnostic, and page-type-agnostic guidelines aligned with WCAG 2.2, W3C ARIA APG, NN/g Visual Hierarchy, and GOV.UK usability testing.
 ---
 
-## Overview
-Brief Deals Design System is an AI-native design system built on Google Stitch principles. It prioritizes clarity, content hierarchy, and immediate scanability for high-signal discount information. Every visual treatment emphasizes signal-to-noise ratio: eliminating distractions, highlighting concrete savings, and conveying timeliness.
+# 通用網頁可讀性與易用性設計指南
 
-## Colors
-- **Primary (`#2563eb`) & Primary Light (`#eff6ff`)**: Used for branding, active states, and focal actions.
-- **Surface (`#ffffff`) & Background (`#f8fafc`)**: Neutral background hierarchy creating clean separation between layout canvas and interactive deal cards.
-- **Text Primary (`#0f172a`) & Text Body (`#334155`)**: High-contrast typography ensuring effortless readability under all lighting conditions.
-- **Category Semantic Accents**:
-  - `steam` (Emerald/Green): Represents gaming value and historical low discounts.
-  - `toy` (Pink/Rose): Collectibles, LEGO exhibitions, and toys.
-  - `flight` (Purple/Violet): Bug fares and airline promotions.
-  - `hotel` (Amber/Yellow): Hotel vouchers and travel accommodations.
-  - `tech` (Indigo/Blue): Durable electronics and appliances.
+本文件是一份**跨視覺風格、跨網頁類型**（適用於活動頁、長篇文章頁、資訊看板、工具頁等）的獨立易用性標準。所有條目均以**可驗收的使用者結果**撰寫，讓設計師、工程師與 Agent 都能直接據此建立驗收條件。
 
-## Typography
-Use the native platform sans-serif stack (`-apple-system`, `PingFang TC`, `Noto Sans TC`) for zero web-font latency and crisp rendering on high-DPI displays.
-- **H1**: Bold page hero header with slight negative letter spacing.
-- **H2**: Card titles, structured for 2-line maximum scannability.
-- **Body & Caption**: Clear, tabular-number-friendly typography for prices, timestamps, and deal quotes.
+> 特定頁面的視覺系統、色票、斷點與元件決策，請另行記錄於各自的頁面設計文件（例如優惠頁請見 [DEALS-DESIGN.md](./DEALS-DESIGN.md)）。
 
-## Layout & Spacing
-Built on a consistent 4px/8px modular scale (`xs: 4px`, `sm: 8px`, `md: 16px`, `lg: 24px`, `xl: 32px`).
-Cards are organized in an adaptive CSS Grid with responsive columns (1 column on mobile, 2 columns on tablet/desktop, max container width 960px).
+---
 
-## Elevation & Depth
-Stitch emphasizes subtle, tactile elevation rather than heavy drop shadows:
-- **Level 0 (Flat)**: Background and subtle containers.
-- **Level 1 (Card default)**: `box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02);` with a crisp `1px solid var(--border)` boundary.
-- **Level 2 (Card hover)**: `box-shadow: 0 10px 25px -5px rgba(0,0,0,0.06), 0 8px 10px -6px rgba(0,0,0,0.03);` accompanied by a smooth `translateY(-2px)` elevation.
+## 1. 視覺層級與任務導向首屏（Visual Hierarchy & Task-First Above the Fold）
+- **以訪客任務為核心**：訪客進入頁面後，能迅速辨認這頁的用途，並直接找到完成主要任務所需的資訊或入口（例如活動頁優先呈現時間地點與報名入口，文章頁優先呈現標題、導讀摘要與閱讀起點，清單頁優先呈現篩選與核心項目）。
+- **主客反差（Figure-Ground）**：核心內容與背景、外圍控制項之間有清楚區隔，使用者不會把預設篩選態、導覽列或外框誤認為主要內容。
+- **層狀掃描（Layer-Cake Scanning）**：使用者只掃描標題、分類標記與關鍵摘要，就能決定是否展開或深入閱讀，無須逐字讀完全文才能判斷。
+- **鄰近性分組（Proximity）**：相關資訊之間的距離明顯小於不同群組之間的距離，一眼即可辨識歸屬關係。
+- **節制的字級與操作暗示（Scale & Signifiers）**：全頁維持有限且具反差的字級層階；每個區塊或項目僅突顯一個主要操作，次要操作視覺退後，避免大量高飽和或實心重按鈕彼此競爭。
+- **快速自查（瞇眼檢視／Squint Test）**：瞇眼檢視畫面時，視覺重量應自然落在該頁最重要的資訊與核心入口上，不被外圍控制項搶走焦點。
 
-## Shapes
-- `sm` (4px): Subtle micro-controls and inner borders.
-- `md` (8px): Action buttons, inputs, and search fields.
-- `lg` (12px): Standard deal cards and control panels.
-- `full` (9999px): Category tags, filter pills, and live indicator badges.
+---
 
-## Components
-### Deal Card
-The atomic unit of the dashboard. Contains header metadata (category tag + post timestamp), bold title, highlight badge (e.g. -90% 史低), summary description, quoted original post context, and external action link.
+## 2. 清楚的繁體中文標籤（Clear Traditional Chinese Labels）
+- **看得懂的文字標示**：所有控制項、功能入口、篩選狀態與輔助工具皆提供明確的繁體中文標籤（例如「文字大小」、「關閉」、「回到頂部」、「清除搜尋」），不要求使用者靠純圖示或英文縮寫猜測用途；手機版亦不隱藏關鍵操作標籤。
+- **行動導向文案**：按鈕與連結直接說明點擊後的結果（例如「看詳情」、「報名活動」、「下載簡報」），避免模糊的「點這裡」、「更多」。
+- **一致的狀態措辭**：切換型控制項（如收藏／已收藏、展開／收合）在視覺文字與語意屬性（`aria-pressed`、`aria-expanded`）上保持一致。
 
-### Live Status Indicator
-A header badge featuring an animated pulse dot (`#10b981`) and human-readable last-updated timestamp alongside the 7-day rolling window policy.
+---
 
-### Filter Pills & Search Input
-Fast, tactile client-side controls providing zero-latency filtering by category and instant full-text search across titles, descriptions, and quotes.
+## 3. 文字縮放與窄螢幕重排（Resize Text & Reflow）
+依據 WCAG 2.2，將「文字縮放」與「窄螢幕重排」拆開獨立驗收：
 
-## Do's and Don'ts
-- **Do**: Always display exact post timestamps and concrete savings percentages.
-- **Do**: Ensure all category tags maintain high color contrast with WCAG AA compliance.
-- **Don't**: Introduce heavy dark shadows, loud animated banners, or intrusive ads.
-- **Don't**: Clutter cards with irrelevant diary text or unverified discount claims.
+- **文字縮放（Resize Text，最高 200%）**：
+  - 文字放大到 **200%** 後，使用者仍能完整閱讀所有內容並完成主要任務，不會發生文字重疊、截斷或控制項無法操作。
+  - 表單輸入框（含搜尋欄）、按鈕與標籤會與正文同步放大，不會被固定尺寸鎖死。
+  - 若頁面提供內建文字大小切換，重整或再次造訪時應在首次繪製前套用已存偏好，避免畫面閃爍跳動。
+- **窄螢幕重排（Reflow，320 CSS px）**：
+  - 在 **`320 CSS px`** 寬度下，一般垂直捲動內容無須橫向捲動即可完整閱讀與操作，輸入框右緣與多組分類／選項皆完整可見、不被裁切。
+  - **二維內容例外**：地圖、複雜數據表格、圖表、繪圖或工具列等本質上需要二維空間呈現的內容，可保留區域捲動或專屬互動方式，不強求壓扁失真。
+- **浮層與模態面板閱讀**：
+  - 彈窗、抽屜或詳情面板在窄螢幕或高文字縮放時，不應因過高的固定頁首與固定頁尾壓縮正文空間，須確保正文與所有操作皆可順暢捲讀，且「關閉」操作容易找到。
+- **組合壓力測試（建議加強項）**：
+  - 除上述兩項獨立標準外，建議額外以 **`320×568 @ 200%`** 進行組合壓力測試，確保極窄手機加上最大文字縮放時，主頁與開啟的詳情面板仍無破版、可完成操作。
+- *常見實作範例（非唯一解法）*：全站字級使用 `rem` 相對單位、搜尋框佔滿容器寬度、分類選項允許 `flex-wrap` 自動換行、高縮放浮層採單一容器統一捲動搭配頂部固定關閉列。
+
+---
+
+## 4. 對比度（Contrast）
+- **文字與控制項達 WCAG AA**：正文、次要輔助文字（時間、來源、說明）、按鈕文字與輸入框邊界皆滿足 **WCAG AA** 對比標準（一般文字至少 `4.5:1`，大字與 UI 元件邊界至少 `3:1`），戶外強光下仍可清晰辨識。
+- **不單靠顏色傳達資訊**：分類、選取狀態、成功／錯誤訊息除了顏色外，須搭配文字、圖示、線條或底框等非色彩線索。
+
+---
+
+## 5. 觸控尺寸（Touch Targets）
+- **最小 `44×44px` 熱區**：所有主要互動元件（按鈕、導覽連結、篩選選項、輸入框、清除鈕、關閉鈕、切換開關）的可點擊尺寸皆至少 **`44×44px`**。
+- **防誤觸間距**：相鄰可點擊元件之間保留足夠間距，避免單手拇指操作或高字級換行時重疊誤按。
+
+---
+
+## 6. 鍵盤焦點管理（Keyboard Focus）
+- **全功能鍵盤可達與可見焦點**：所有互動元件皆可僅以鍵盤（`Tab` / `Shift+Tab` / `Enter` / `Space` / `Escape`）操作，並提供高對比 `:focus-visible` 外框與「跳到主要內容」連結。
+- **就地操作不掉焦**：切換篩選、排序、收藏、開關狀態等就地更新操作後，鍵盤焦點維持在原控制項上，不因整區重繪而跳回頁面頂端或 `document.body`；若該項目因篩選條件被移除，則將焦點順移至相鄰有效項目或重設入口。
+- **模態對話框（Modal Dialog，`aria-modal="true"`）**：
+  1. 開啟後，鍵盤焦點**立即**移入對話框內的明確起點（如「關閉」鈕或標題）；
+  2. 開啟期間，啟用 **Focus Trap**（`Tab` / `Shift+Tab` 循環鎖定於對話框內，不穿透到背景頁面）；
+  3. 按 `Escape` 或點擊關閉後，焦點精準回復到原本觸發開啟的項目，必要時捲回可視範圍。
+- **非模態面板（註腳彈出框、展開區塊、非模態側欄）**：
+  - **不可**鎖定焦點（不應使用 Focus Trap），須允許使用者自由繼續操作頁面其他區域；
+  - 當使用者主動關閉該面板時，仍應將焦點合理回復至原本的觸發元件。
+
+---
+
+## 7. 誠實操作回饋（Action Feedback）
+- **結果誠實且具體**：僅在操作確實成功後（如剪貼簿寫入回傳成功、表單確實送出）才顯示成功提示，絕不假報成功。
+- **失敗時提供可行退路**：當自動操作失敗時，以繁體中文清楚說明並提供立即可用的替代方式（例如可手動選取複製的輸入框或重試按鈕）。
+- **明確的空狀態與即時狀態**：搜尋無結果、清單為空或資料更新時，顯示清楚的繁體中文說明與一步復原操作，並對動態提示加上 `role="status"` / `aria-live="polite"`。
+- **尊重動態偏好**：支援 `prefers-reduced-motion`，在使用者偏好減少動態時關閉非必要動畫與平滑捲動。
+
+---
+
+## 8. 通用驗收檢核表（Page-Type-Agnostic Acceptance Checklist）
+
+建立或改版**任何類型的網頁**（活動頁、文章頁、清單看板、表單頁）時，可直接據此建立驗收條件：
+
+| 編號 | 驗收面向 | 通過標準（Pass Criteria） |
+| :--- | :--- | :--- |
+| A1 | **窄螢幕重排（320 CSS px）** | 在 `320 CSS px` 寬度下，一般垂直內容無須橫向捲動即可閱讀與操作（地圖、寬數據表等二維內容可有例外）；表單與分類選項完整可見、無裁切。 |
+| A2 | **200% 文字縮放** | 文字放大至 `200%` 後，正文、標題、按鈕與輸入框皆同步放大，無重疊截斷，使用者仍能完整閱讀內容並完成主要任務。 |
+| A3 | **組合壓力測試與浮層閱讀** | 若頁面含模態對話框、抽屜或詳情面板，在 `320×568 @ 200%` 組合測試下開啟後，正文與所有操作鈕皆可順暢捲讀，且「關閉」操作容易找到並能正常關閉。 |
+| A4 | **任務導向首屏與視覺層級** | 訪客能辨認這頁的用途並找到完成主要任務所需的資訊或入口；瞇眼自查時，外圍控制項的視覺重量不壓過核心內容與主要入口。 |
+| A5 | **繁中標籤與對比** | 所有控制項具備清楚繁體中文標籤（手機版亦不隱藏關鍵標籤）；文字與互動元件達 WCAG AA 對比，狀態不只靠顏色區分。 |
+| A6 | **觸控熱區** | 所有主要互動控制項高度或熱區皆 `≥ 44×44px`，相鄰元件無重疊誤觸。 |
+| A7 | **鍵盤焦點完整流程** | 就地操作（篩選、切換狀態等）後焦點不遺失；**開啟模態對話框時**焦點立即進入並啟用 Focus Trap，非模態面板則不鎖定焦點；關閉後焦點皆回到原觸發項目。 |
+| A8 | **誠實操作回饋** | 成功操作有清楚即時提示；模擬失敗（如複製或送出失敗）時不假報成功，並呈現可操作的備援提示；零未處理 Console 錯誤。 |
+| A9 | **代表性任務走查** | 為每個頁面選一到兩項訪客會做的任務（例如活動頁測「找到時間、地點和報名入口」，文章頁測「找到摘要和指定段落」），由 reviewer 或 agent 在手機寬度下從首屏實際操作到完成任務；記錄在哪一步容易看漏、誤按或失去操作位置，並標明實際測過的畫面尺寸、字級與操作方式。跨年齡真人實機測試列為有條件時再補做的研究項目。 |
